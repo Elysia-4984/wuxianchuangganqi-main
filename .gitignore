@@ -1,0 +1,5 @@
+docs/
+tests/
+.pytest_cache/
+uniapp/HBuilderX/
+uniapp/app/*/unpackage/
